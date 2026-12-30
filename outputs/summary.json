@@ -1,0 +1,16 @@
+{
+  "rows": 150000,
+  "default_rate": 0.06684,
+  "features_in_scorecard": [
+    "TotalPastDue",
+    "RevolvingUtilizationOfUnsecuredLines",
+    "NumberOfTimes90DaysLate",
+    "NumberOfTime60-89DaysPastDueNotWorse",
+    "age",
+    "DebtRatio",
+    "NumberRealEstateLoansOrLines",
+    "NumberOfDependents"
+  ],
+  "test_mean_PD": 0.06652378154325442,
+  "test_actual_default_rate": 0.06683333333333333
+}
